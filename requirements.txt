@@ -1,0 +1,8 @@
+opencv-python-headless>=4.11.0
+google-genai>=1.0.0
+python-telegram-bot>=20.0
+python-dotenv>=1.0.0
+numpy<2; python_version < "3.13"
+numpy>=2; python_version >= "3.13"
+Pillow>=10.0.0
+colorlog>=6.7.0

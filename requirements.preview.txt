@@ -1,0 +1,3 @@
+# Install this only when you want local desktop live preview (cv2.imshow).
+# It replaces headless OpenCV.
+opencv-python>=4.11.0
